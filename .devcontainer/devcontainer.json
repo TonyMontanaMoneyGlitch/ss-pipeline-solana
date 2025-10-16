@@ -1,0 +1,5 @@
+{
+  "name": "anchor-0.32",
+  "image": "ghcr.io/coral-xyz/anchor:0.32.1",
+  "postCreateCommand": "solana --version && anchor --version && rustc --version && cargo --version"
+}
