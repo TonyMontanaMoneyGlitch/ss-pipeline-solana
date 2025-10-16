@@ -1,0 +1,21 @@
+# Node / Next
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+dist/
+build/
+.out/
+
+# Rust / Anchor
+target/
+**/target/
+.anchor/
+
+# Misc
+npm-debug.log*
+yarn-error.log
+.DS_Store
+.vscode/
+.oryx/
+.codespaces/
